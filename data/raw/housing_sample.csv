@@ -1,0 +1,13 @@
+listing_id,city,neighborhood,rooms,size_sqm,floor,year_built,distance_metro_km,has_elevator,has_balcony,latitude,longitude,price
+1,Tel Aviv,Florentin,2,58,3,1985,0.4,1,1,32.0564,34.7723,2320000
+2,Tel Aviv,Ramat Aviv,4,110,6,2002,0.9,1,1,32.1135,34.7960,4250000
+3,Jerusalem,Katamon,3,85,2,1978,1.2,0,1,31.7513,35.2208,2100000
+4,Jerusalem,Givat Shaul,4,95,7,1995,0.6,1,0,31.7872,35.1889,2450000
+5,Haifa,Carmel Center,3,88,5,2010,0.3,1,1,32.8090,34.9896,1675000
+6,Haifa,Neve Shaanan,4,120,8,2015,1.8,1,1,32.7913,35.0206,1980000
+7,Ramat Gan,Bursa,3,72,9,1998,0.2,1,0,32.0835,34.8149,1890000
+8,Ramat Gan,Ramat Chen,5,140,2,2018,1.5,1,1,32.0614,34.8256,3620000
+9,Bat Yam,Park Hayam,3,80,12,2016,0.1,1,1,32.0201,34.7448,1760000
+10,Bat Yam,SSF,2,60,1,1965,0.5,0,0,32.0156,34.7421,1320000
+11,Netanya,City Center,4,105,10,2008,0.7,1,1,32.3329,34.8589,1910000
+12,Netanya,Poleg,5,150,15,2020,2.3,1,1,32.2765,34.8604,3180000
